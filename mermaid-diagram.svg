@@ -1,0 +1,149 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1276.1999999999998 1312.6" width="1276.1999999999998" height="1312.6" style="--bg:#18181B;--fg:#F4F4F5;--line:#71717A;--muted:#A1A1AA;--surface:#27272A;--border:#3F3F46;background:var(--bg)">
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap');
+  @import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&amp;display=swap');
+  text { font-family: 'Inter', system-ui, sans-serif; }
+  .mono { font-family: 'JetBrains Mono', 'SF Mono', 'Fira Code', ui-monospace, monospace; }
+  svg {
+    /* Derived from --bg and --fg (overridable via --line, --accent, etc.) */
+    --_text:          var(--fg);
+    --_text-sec:      var(--muted, color-mix(in srgb, var(--fg) 60%, var(--bg)));
+    --_text-muted:    var(--muted, color-mix(in srgb, var(--fg) 40%, var(--bg)));
+    --_text-faint:    color-mix(in srgb, var(--fg) 25%, var(--bg));
+    --_line:          var(--line, color-mix(in srgb, var(--fg) 50%, var(--bg)));
+    --_arrow:         var(--accent, color-mix(in srgb, var(--fg) 85%, var(--bg)));
+    --_node-fill:     var(--surface, color-mix(in srgb, var(--fg) 3%, var(--bg)));
+    --_node-stroke:   var(--border, color-mix(in srgb, var(--fg) 20%, var(--bg)));
+    --_group-fill:    var(--bg);
+    --_group-hdr:     color-mix(in srgb, var(--fg) 5%, var(--bg));
+    --_inner-stroke:  color-mix(in srgb, var(--fg) 12%, var(--bg));
+    --_key-badge:     color-mix(in srgb, var(--fg) 10%, var(--bg));
+  }
+</style>
+<defs>
+  <marker id="cls-inherit" markerWidth="12" markerHeight="10" refX="12" refY="5" orient="auto-start-reverse">
+    <polygon points="0 0, 12 5, 0 10" fill="var(--bg)" stroke="var(--_arrow)" stroke-width="1.5" />
+  </marker>
+  <marker id="cls-composition" markerWidth="12" markerHeight="10" refX="0" refY="5" orient="auto-start-reverse">
+    <polygon points="6 0, 12 5, 6 10, 0 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="1" />
+  </marker>
+  <marker id="cls-aggregation" markerWidth="12" markerHeight="10" refX="0" refY="5" orient="auto-start-reverse">
+    <polygon points="6 0, 12 5, 6 10, 0 5" fill="var(--bg)" stroke="var(--_arrow)" stroke-width="1.5" />
+  </marker>
+  <marker id="cls-arrow" markerWidth="8" markerHeight="6" refX="8" refY="3" orient="auto-start-reverse">
+    <polyline points="0 0, 8 3, 0 6" fill="none" stroke="var(--_arrow)" stroke-width="1.5" />
+  </marker>
+</defs>
+<polyline class="class-relationship" data-from="Matrix" data-to="cmplx" data-type="composition" data-marker-at="from" data-label="composes (data_)" data-to-cardinality="1..*" points="666.63,764.3 666.63,904.5999999999999" fill="none" stroke="var(--_line)" stroke-width="1" marker-start="url(#cls-composition)" />
+<polyline class="class-relationship" data-from="MainModule" data-to="Matrix" data-type="dependency" data-marker-at="to" data-label="creates &amp; operates on" points="666.63,176 666.63,316.3" fill="none" stroke="var(--_line)" stroke-width="1" stroke-dasharray="6 4" marker-end="url(#cls-arrow)" />
+<polyline class="class-relationship" data-from="MainModule" data-to="cmplx" data-type="dependency" data-marker-at="to" data-label="parses &amp; prints" points="626.63,176 626.63,186 403.13,186 403.13,854.5999999999999 531.4966666666667,854.5999999999999 531.4966666666667,904.5999999999999" fill="none" stroke="var(--_line)" stroke-width="1" stroke-dasharray="6 4" marker-end="url(#cls-arrow)" />
+<g class="class-node" data-id="+parse_input(input" data-label="+parse_input(input">
+  <rect x="40" y="128" width="260.2" height="68" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <rect x="40" y="128" width="260.2" height="32" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <text x="170.1" y="144" text-anchor="middle" font-size="13" font-weight="700" fill="var(--_text)" dy="4.55">+parse_input(input</text>
+  <line x1="40" y1="160" x2="300.2" y2="160" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="48" y="174" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-sec)">string&amp;, success: int&amp;) Matrix</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">const</tspan></text>
+  <line x1="40" y1="188" x2="300.2" y2="188" stroke="var(--_node-stroke)" stroke-width="0.75" />
+</g>
+<g class="class-node" data-id="+parse_element(element" data-label="+parse_element(element">
+  <rect x="982.5999999999999" y="40" width="253.6" height="68" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <rect x="982.5999999999999" y="40" width="253.6" height="32" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <text x="1109.3999999999999" y="56" text-anchor="middle" font-size="13" font-weight="700" fill="var(--_text)" dy="4.55">+parse_element(element</text>
+  <line x1="982.5999999999999" y1="72" x2="1236.1999999999998" y2="72" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="990.5999999999999" y="86" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-sec)">string&amp;, success: int&amp;) cmplx</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">const</tspan></text>
+  <line x1="982.5999999999999" y1="100" x2="1236.1999999999998" y2="100" stroke="var(--_node-stroke)" stroke-width="0.75" />
+</g>
+<g class="class-node" data-id="+parse_double(s" data-label="+parse_double(s">
+  <rect x="461.79999999999995" y="40" width="240.4" height="68" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <rect x="461.79999999999995" y="40" width="240.4" height="32" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <text x="582" y="56" text-anchor="middle" font-size="13" font-weight="700" fill="var(--_text)" dy="4.55">+parse_double(s</text>
+  <line x1="461.79999999999995" y1="72" x2="702.1999999999999" y2="72" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="469.79999999999995" y="86" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-sec)">string&amp;, out: double&amp;) bool</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">const</tspan></text>
+  <line x1="461.79999999999995" y1="100" x2="702.1999999999999" y2="100" stroke="var(--_node-stroke)" stroke-width="0.75" />
+</g>
+<g class="class-node" data-id="+parse_imag(s" data-label="+parse_imag(s">
+  <rect x="722.1999999999999" y="40" width="240.4" height="68" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <rect x="722.1999999999999" y="40" width="240.4" height="32" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <text x="842.4" y="56" text-anchor="middle" font-size="13" font-weight="700" fill="var(--_text)" dy="4.55">+parse_imag(s</text>
+  <line x1="722.1999999999999" y1="72" x2="962.5999999999999" y2="72" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="730.1999999999999" y="86" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-sec)">string&amp;, out: double&amp;) bool</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">const</tspan></text>
+  <line x1="722.1999999999999" y1="100" x2="962.5999999999999" y2="100" stroke="var(--_node-stroke)" stroke-width="0.75" />
+</g>
+<g class="class-node" data-id="+parse_int(s" data-label="+parse_int(s">
+  <rect x="221.2" y="40" width="220.6" height="68" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <rect x="221.2" y="40" width="220.6" height="32" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <text x="331.5" y="56" text-anchor="middle" font-size="13" font-weight="700" fill="var(--_text)" dy="4.55">+parse_int(s</text>
+  <line x1="221.2" y1="72" x2="441.79999999999995" y2="72" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="229.2" y="86" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-sec)">string&amp;, out: int&amp;) bool</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">const</tspan></text>
+  <line x1="221.2" y1="100" x2="441.79999999999995" y2="100" stroke="var(--_node-stroke)" stroke-width="0.75" />
+</g>
+<g class="class-node" data-id="+trim(s" data-label="+trim(s">
+  <rect x="40" y="40" width="161.2" height="68" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <rect x="40" y="40" width="161.2" height="32" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <text x="120.6" y="56" text-anchor="middle" font-size="13" font-weight="700" fill="var(--_text)" dy="4.55">+trim(s</text>
+  <line x1="40" y1="72" x2="201.2" y2="72" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="48" y="86" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-sec)">string&amp;) string</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">const</tspan></text>
+  <line x1="40" y1="100" x2="201.2" y2="100" stroke="var(--_node-stroke)" stroke-width="0.75" />
+</g>
+<g class="class-node" data-id="Matrix" data-label="Matrix">
+  <rect x="444.13" y="316.3" width="445" height="448" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <rect x="444.13" y="316.3" width="445" height="32" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <text x="666.63" y="332.3" text-anchor="middle" font-size="13" font-weight="700" fill="var(--_text)" dy="4.55">Matrix</text>
+  <line x1="444.13" y1="348.3" x2="889.13" y2="348.3" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="452.13" y="362.3" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">- </tspan><tspan fill="var(--_text-sec)">rows_</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">int</tspan></text>
+  <text x="452.13" y="382.3" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">- </tspan><tspan fill="var(--_text-sec)">columns_</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">int</tspan></text>
+  <text x="452.13" y="402.3" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">- </tspan><tspan fill="var(--_text-sec)">data_</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">vector~cmplx~</tspan></text>
+  <line x1="444.13" y1="416.3" x2="889.13" y2="416.3" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="452.13" y="430.3" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">Matrix(rows: int, columns: int)</tspan></text>
+  <text x="452.13" y="450.3" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">Matrix(rows: int, columns: int, data: vector~cmplx~)</tspan></text>
+  <text x="452.13" y="470.3" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">rows()</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">int</tspan></text>
+  <text x="452.13" y="490.3" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">columns()</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">int</tspan></text>
+  <text x="452.13" y="510.3" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">size()</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">int</tspan></text>
+  <text x="452.13" y="530.3" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">at(row: int, column: int)</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">const cmplx&amp;</tspan></text>
+  <text x="452.13" y="550.3" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">operator+(other: const Matrix&amp;)</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">Matrix</tspan></text>
+  <text x="452.13" y="570.3" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">operator-(other: const Matrix&amp;)</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">Matrix</tspan></text>
+  <text x="452.13" y="590.3" class="mono" dy="0.35em" font-size="11" font-weight="400" font-style="italic"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">operator(other: const Matrix&amp;)</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">Matrix</tspan></text>
+  <text x="452.13" y="610.3" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">operator/(other: const Matrix&amp;)</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">Matrix</tspan></text>
+  <text x="452.13" y="630.3" class="mono" dy="0.35em" font-size="11" font-weight="400" font-style="italic"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">operator*=(other: const Matrix&amp;)</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">Matrix&amp;</tspan></text>
+  <text x="452.13" y="650.3" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">operator/=(other: const Matrix&amp;)</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">Matrix&amp;</tspan></text>
+  <text x="452.13" y="670.3" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">transpose()</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">Matrix</tspan></text>
+  <text x="452.13" y="690.3" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">determinant()</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">cmplx</tspan></text>
+  <text x="452.13" y="710.3" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">inverse()</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">Matrix</tspan></text>
+  <text x="452.13" y="730.3" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">power(exponent: int)</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">Matrix</tspan></text>
+  <text x="452.13" y="750.3" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">friend operator≪(os: ostream&amp;, matrix: const Matrix&amp;)</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">ostream&amp;</tspan></text>
+</g>
+<g class="class-node" data-id="cmplx" data-label="cmplx">
+  <rect x="396.36333333333334" y="904.5999999999999" width="405.4" height="368" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <rect x="396.36333333333334" y="904.5999999999999" width="405.4" height="32" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <text x="599.0633333333333" y="920.5999999999999" text-anchor="middle" font-size="13" font-weight="700" fill="var(--_text)" dy="4.55">cmplx</text>
+  <line x1="396.36333333333334" y1="936.5999999999999" x2="801.7633333333333" y2="936.5999999999999" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="404.36333333333334" y="950.5999999999999" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">- </tspan><tspan fill="var(--_text-sec)">re</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">double</tspan></text>
+  <text x="404.36333333333334" y="970.5999999999999" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">- </tspan><tspan fill="var(--_text-sec)">im</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">double</tspan></text>
+  <line x1="396.36333333333334" y1="984.5999999999999" x2="801.7633333333333" y2="984.5999999999999" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="404.36333333333334" y="998.5999999999999" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">cmplx(r: double = 0.0, i: double = 0.0)</tspan></text>
+  <text x="404.36333333333334" y="1018.5999999999999" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">real()</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">double</tspan></text>
+  <text x="404.36333333333334" y="1038.6" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">imag()</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">double</tspan></text>
+  <text x="404.36333333333334" y="1058.6" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">operator+(other: const cmplx&amp;)</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">cmplx</tspan></text>
+  <text x="404.36333333333334" y="1078.6" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">operator-(other: const cmplx&amp;)</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">cmplx</tspan></text>
+  <text x="404.36333333333334" y="1098.6" class="mono" dy="0.35em" font-size="11" font-weight="400" font-style="italic"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">operator(other: const cmplx&amp;)</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">cmplx</tspan></text>
+  <text x="404.36333333333334" y="1118.6" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">operator/(other: const cmplx&amp;)</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">cmplx</tspan></text>
+  <text x="404.36333333333334" y="1138.6" class="mono" dy="0.35em" font-size="11" font-weight="400" font-style="italic"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">operator*=(other: const cmplx&amp;)</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">cmplx&amp;</tspan></text>
+  <text x="404.36333333333334" y="1158.6" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">operator/=(other: const cmplx&amp;)</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">cmplx&amp;</tspan></text>
+  <text x="404.36333333333334" y="1178.6" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">operator+=(other: const cmplx&amp;)</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">cmplx&amp;</tspan></text>
+  <text x="404.36333333333334" y="1198.6" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">operator-=(other: const cmplx&amp;)</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">cmplx&amp;</tspan></text>
+  <text x="404.36333333333334" y="1218.6" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">operator-()</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">cmplx</tspan></text>
+  <text x="404.36333333333334" y="1238.6" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">abs()</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">double</tspan></text>
+  <text x="404.36333333333334" y="1258.6" class="mono" dy="0.35em" font-size="11" font-weight="400"><tspan fill="var(--_text-faint)">+ </tspan><tspan fill="var(--_text-sec)">friend operator≪(os: ostream&amp;, c: const cmplx&amp;)</tspan><tspan fill="var(--_text-faint)">: </tspan><tspan fill="var(--_text-muted)">ostream&amp;</tspan></text>
+</g>
+<g class="class-node" data-id="MainModule" data-label="MainModule">
+  <rect x="586.63" y="128" width="120" height="48" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <rect x="586.63" y="128" width="120" height="32" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <text x="646.63" y="144" text-anchor="middle" font-size="13" font-weight="700" fill="var(--_text)" dy="4.55">MainModule</text>
+  <line x1="586.63" y1="160" x2="706.63" y2="160" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <line x1="586.63" y1="168" x2="706.63" y2="168" stroke="var(--_node-stroke)" stroke-width="0.75" />
+</g>
+<text x="715.738" y="826.4499999999999" font-size="11" text-anchor="middle" font-weight="400" fill="var(--_text-muted)" dy="3.8499999999999996">composes (data_)</text>
+<text x="652.63" y="890.5999999999999" font-size="11" text-anchor="middle" font-weight="400" fill="var(--_text-muted)" dy="3.8499999999999996">1..*</text>
+<text x="725.836" y="238.15" font-size="11" text-anchor="middle" font-weight="400" fill="var(--_text-muted)" dy="3.8499999999999996">creates &amp; operates on</text>
+<text x="360.66499999999996" y="532.3" font-size="11" text-anchor="middle" font-weight="400" fill="var(--_text-muted)" dy="3.8499999999999996">parses &amp; prints</text>
+</svg>

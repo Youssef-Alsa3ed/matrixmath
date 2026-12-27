@@ -135,7 +135,7 @@ Matrix Matrix::transpose() const {
 
 cmplx Matrix::determinant() const {
     if (rows_ != columns_) {
-        throw std::invalid_argument("Determinant requires a square matrix.");
+        throw std::logic_error("Determinant requires a square matrix.");
     }
 
     if (rows_ == 1) {
@@ -175,7 +175,7 @@ cmplx Matrix::determinant() const {
 
 Matrix Matrix::inverse() const {
     if (rows_ != columns_) {
-        throw std::invalid_argument("Inverse requires a square matrix.");
+        throw std::logic_error("Inverse requires a square matrix.");
     }
 
     const int n = rows_;
@@ -240,7 +240,7 @@ Matrix Matrix::inverse() const {
 
 Matrix Matrix::power(int exponent) const {
     if (rows_ != columns_) {
-        throw std::invalid_argument("Power requires a square matrix.");
+        throw std::logic_error("Power requires a square matrix.");
     }
 
     const int n = rows_;
