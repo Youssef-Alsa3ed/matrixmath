@@ -1,6 +1,10 @@
-# MatrixLib
+# MatrixLib — CSE231s Final Project
 
 A simple C++ command-line calculator (`matrixmath`) for performing arithmetic and linear algebra operations on matrices of complex numbers.
+
+- **Course:** CSE231s – Computer Programming (Fall 2026)
+- **Department:** Computer and Systems Department, Faculty of Engineering, Ain Shams University
+- **Program:** Sophomore Electrical – Specialized Programs
 
 ## Team Members
 
