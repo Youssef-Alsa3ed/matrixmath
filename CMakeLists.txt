@@ -1,5 +1,9 @@
 cmake_minimum_required(VERSION 3.10)
 
-project(matrixlib)
+project(matrixmath)
 
-add_executable(matrixlib src/main.cpp)
+add_executable(matrixmath
+    src/main.cpp
+    src/cmplx.cpp
+    src/matrix.cpp
+)
