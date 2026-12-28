@@ -11,6 +11,8 @@
 #include "../src/include/cmplx.h"
 #include "../src/include/matrix.h"
 
+
+// hack to omit the main function from the src/main.cpp
 #define main matrixmath_main
 #include "../src/main.cpp"
 #undef main
